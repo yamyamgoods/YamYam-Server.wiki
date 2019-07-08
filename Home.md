@@ -27,6 +27,7 @@
       - [업체 카테고리 보기](https://github.com/yamyamgoods/YamYam-Server/wiki/업체-카테고리-보기)
     - **굿즈 탭**
       - [굿즈 탭(전체보기)](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-탭(전체보기))
+      - [카테고리 페이징)](https://github.com/yamyamgoods/YamYam-Server/wiki/카테고리-페이징)
     - **찜 탭**
       - [나의 찜한 모든 굿즈](https://github.com/yamyamgoods/YamYam-Server/wiki/나의-찜한-모든-굿즈)
       - [찜한 굿즈의 견적 정보](https://github.com/yamyamgoods/YamYam-Server/wiki/찜한-굿즈의-견적-정보)
