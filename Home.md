@@ -19,6 +19,12 @@
       - [리뷰 좋아요 취소](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요-취소)
     - **업체 탭**
       - [업체 랭킹](https://github.com/yamyamgoods/YamYam-Server/wiki/업체-랭킹)
+      - [단골 업체](https://github.com/yamyamgoods/YamYam-Server/wiki/단골-업체)
+      - [업체 즐겨찾기](https://github.com/yamyamgoods/YamYam-Server/wiki/업체-즐겨찾기)
+      - [업체 즐겨찾기 해제](https://github.com/yamyamgoods/YamYam-Server/wiki/업체-즐겨찾기-해제)
+      - [업체 굿즈 보기](https://github.com/yamyamgoods/YamYam-Server/wiki/업체-굿즈-보기)
+      - [업체 굿즈 카테고리 보기](https://github.com/yamyamgoods/YamYam-Server/wiki/업체-굿즈-카테고리-보기)
+      - [업체 카테고리 보기](https://github.com/yamyamgoods/YamYam-Server/wiki/업체-카테고리-보기)
     - **굿즈 탭**
       - [굿즈 탭(전체보기)](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-탭(전체보기))
     - **찜 탭**
