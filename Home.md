@@ -25,4 +25,5 @@
 - **굿즈 상세페이지**
 - **리뷰 상세보기**
 - **알람**
+  - [유저 알람 목록보기](https://github.com/yamyamgoods/YamYam-Server/wiki/유저-알람-목록보기)
 - **검색**
