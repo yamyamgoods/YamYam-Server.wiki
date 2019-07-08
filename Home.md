@@ -14,7 +14,7 @@
       - [베스트 리뷰](https://github.com/yamyamgoods/YamYam-Server/wiki/베스트-리뷰)
       - [찜하기](https://github.com/yamyamgoods/YamYam-Server/wiki/찜하기)
       - [찜해제](https://github.com/yamyamgoods/YamYam-Server/wiki/찜해제)
-      - (미완성)[찜 수정하기](https://github.com/yamyamgoods/YamYam-Server/wiki/찜-수정하기)
+      - [찜 수정하기](https://github.com/yamyamgoods/YamYam-Server/wiki/찜-수정하기)
       - [리뷰 좋아요](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요)
       - [리뷰 좋아요 취소](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요-취소)
     - **업체 탭**
