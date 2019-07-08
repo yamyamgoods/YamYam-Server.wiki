@@ -1,18 +1,26 @@
 # YamYamGoods API 
+
 ### API 카테고리  
-  - **회원**
-    - [카카오 로그인](https://github.com/yamyamgoods/YamYam-Server/wiki/카카오-로그인)
-    - [내 정보](https://github.com/yamyamgoods/YamYam-Server/wiki/내-정보)
-    - [최근 본 상품](최근-본-상품)
-    - [JWT Token 만료](JWT-Token-만료)
-    - [프로필 사진 수정
-](프로필-사진-수정)
-    - [닉네임 수정](닉네임-수정)
-  - **베스트 탭**
-  - **업체 탭**
-  - **굿즈 탭**
-  - **찜 탭**
-  - **굿즈 상세페이지**
-  - **리뷰 상세보기**
-  - **알람**
-  - **검색**
+
+- **회원**
+  - [카카오 로그인](https://github.com/yamyamgoods/YamYam-Server/wiki/카카오-로그인)
+  - [내 정보](https://github.com/yamyamgoods/YamYam-Server/wiki/내-정보)
+  - [최근 본 상품](최근-본-상품)
+  - [JWT Token 만료](JWT-Token-만료)
+  - [프로필 사진 수정](프로필-사진-수정)
+  - [닉네임 수정](닉네임-수정)
+- **베스트 탭**
+  - [베스트 굿즈](https://github.com/yamyamgoods/YamYam-Server/wiki/베스트-굿즈)
+  - [베스트 리뷰](https://github.com/yamyamgoods/YamYam-Server/wiki/베스트-리뷰)
+  - [찜하기](https://github.com/yamyamgoods/YamYam-Server/wiki/찜하기)
+  - [찜해제](https://github.com/yamyamgoods/YamYam-Server/wiki/찜해제)
+  - [찜 수정하기](https://github.com/yamyamgoods/YamYam-Server/wiki/찜-수정하기)
+  - [리뷰 좋아요](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요)
+  - [리뷰 좋아요 취소](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요-취소)
+- **업체 탭**
+- **굿즈 탭**
+- **찜 탭**
+- **굿즈 상세페이지**
+- **리뷰 상세보기**
+- **알람**
+- **검색**
