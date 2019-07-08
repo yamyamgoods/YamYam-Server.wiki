@@ -30,6 +30,9 @@
       - [굿즈 카테고리 페이징](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-카테고리-페이징)
       - [얌얌 추천 기획전 페이징](https://github.com/yamyamgoods/YamYam-Server/wiki/얌얌-추천-기획전-페이징)
       - [얌얌 추천 기획전 굿즈 모두보기](https://github.com/yamyamgoods/YamYam-Server/wiki/얌얌-추천-기획전-굿즈-모두보기)
+      - [카테고리에 따른 굿즈 모두보기](https://github.com/yamyamgoods/YamYam-Server/wiki/카테고리에-따른-굿즈-모두보기)
+      - [가격 범위 보기](https://github.com/yamyamgoods/YamYam-Server/wiki/가격-범위-보기)
+      - [굿즈 카테고리 하위 옵션 보기](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-카테고리-하위-옵션-보기
     - **찜 탭**
       - [나의 찜한 모든 굿즈](https://github.com/yamyamgoods/YamYam-Server/wiki/나의-찜한-모든-굿즈)
       - [찜한 굿즈의 견적 정보](https://github.com/yamyamgoods/YamYam-Server/wiki/찜한-굿즈의-견적-정보)
