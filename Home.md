@@ -32,4 +32,5 @@
   - [리뷰 작성 페이지](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-작성-페이지)
 - **알람**
   - [유저 알람 목록보기](https://github.com/yamyamgoods/YamYam-Server/wiki/유저-알람-목록보기)
+  - [알람 목록에서 리뷰 상세보기](https://github.com/yamyamgoods/YamYam-Server/wiki/알람-목록에서-리뷰-상세보기)
 - **검색**
