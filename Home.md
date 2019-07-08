@@ -18,6 +18,7 @@
       - [리뷰 좋아요](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요)
       - [리뷰 좋아요 취소](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요-취소)
     - **업체 탭**
+      - [업체 랭킹](https://github.com/yamyamgoods/YamYam-Server/wiki/업체-랭킹)
     - **굿즈 탭**
       - [굿즈 탭(전체보기)](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-탭(전체보기))
     - **찜 탭**
