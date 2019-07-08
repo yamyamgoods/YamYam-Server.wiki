@@ -25,6 +25,15 @@
       - [나의 찜한 모든 굿즈](https://github.com/yamyamgoods/YamYam-Server/wiki/나의-찜한-모든-굿즈)
       - [찜한 굿즈의 견적 정보](https://github.com/yamyamgoods/YamYam-Server/wiki/찜한-굿즈의-견적-정보)
     - **굿즈 상세페이지**
+      - [굿즈 상세보기 탭](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-상세보기-탭)
+      - [견적 옵션](https://github.com/yamyamgoods/YamYam-Server/wiki/견적-옵션)
+      - [리뷰 보기](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-보기)
+      - [리뷰 작성](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-작성)
+      - [리뷰 삭제](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-삭제)
+      - [찜하기](https://github.com/yamyamgoods/YamYam-Server/wiki/찜하기)
+      - [찜해제](https://github.com/yamyamgoods/YamYam-Server/wiki/찜해제)
+      - [리뷰 좋아요](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요)
+      - [리뷰 좋아요 취소](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요-취소)
     - **리뷰 상세보기**
       - [리뷰 상세보기](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-상세보기)
       - [리뷰의 댓글 보기](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰의-댓글-보기)
