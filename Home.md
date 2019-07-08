@@ -41,6 +41,7 @@
       - [견적 옵션](https://github.com/yamyamgoods/YamYam-Server/wiki/견적-옵션)
       - [리뷰 보기](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-보기)
       - [리뷰 작성](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-작성)
+      - [리뷰 수정](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-수정)
       - [리뷰 삭제](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-삭제)
       - [찜하기](https://github.com/yamyamgoods/YamYam-Server/wiki/찜하기)
       - [찜해제](https://github.com/yamyamgoods/YamYam-Server/wiki/찜해제)
