@@ -19,6 +19,7 @@
       - [리뷰 좋아요 취소](https://github.com/yamyamgoods/YamYam-Server/wiki/리뷰-좋아요-취소)
     - **업체 탭**
     - **굿즈 탭**
+      - [굿즈 탭(전체보기)](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-탭(전체보기))
     - **찜 탭**
       - [나의 찜한 모든 굿즈](https://github.com/yamyamgoods/YamYam-Server/wiki/나의-찜한-모든-굿즈)
       - [찜한 굿즈의 견적 정보](https://github.com/yamyamgoods/YamYam-Server/wiki/찜한-굿즈의-견적-정보)
