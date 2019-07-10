@@ -61,4 +61,4 @@
 - **검색**
   - [굿즈 이름 검색](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-이름-검색)
   - [스토어 이름 검색](https://github.com/yamyamgoods/YamYam-Server/wiki/스토어-이름-검색)
-
+- **통신 여부(https://github.com/yamyamgoods/YamYam-Server/wiki/통신-여부)**
