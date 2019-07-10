@@ -1,6 +1,6 @@
 # YamYamGoods API 
 
-###[통신 여부](https://github.com/yamyamgoods/YamYam-Server/wiki/통신-여부)
+### [통신 여부](https://github.com/yamyamgoods/YamYam-Server/wiki/통신-여부)
 ### API 카테고리  
 
 - **회원**
