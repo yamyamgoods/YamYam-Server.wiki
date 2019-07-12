@@ -1,0 +1,1 @@
+![Server ERD](https://github.com/yamyamgoods/YamYam-Server/blob/dev/public/images/server-erd.png)
