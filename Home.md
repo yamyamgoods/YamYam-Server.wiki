@@ -4,15 +4,6 @@
 
 - [통신 여부](https://github.com/yamyamgoods/YamYam-Server/wiki/통신-여부)
 
-------
-
-### 서버 환경
-
-- [ERD](https://github.com/yamyamgoods/YamYam-Server/wiki/ERD)
-- [Architecture](https://github.com/yamyamgoods/YamYam-Server/wiki/Architecture)
-
-------
-
 ### API  
 
 - **회원**
@@ -73,4 +64,4 @@
   - [알람 목록에서 리뷰 상세보기](https://github.com/yamyamgoods/YamYam-Server/wiki/알람-목록에서-리뷰-상세보기)
 - **검색**
   - [굿즈 이름 검색](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-이름-검색)
-  - [스토어 이름 검색](https://github.com/yamyamgoods/YamYam-Server/wiki/스토어-이름-검색)
+  - [스토어 이름 검색](
