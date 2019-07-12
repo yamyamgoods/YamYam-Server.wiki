@@ -64,4 +64,4 @@
   - [알람 목록에서 리뷰 상세보기](https://github.com/yamyamgoods/YamYam-Server/wiki/알람-목록에서-리뷰-상세보기)
 - **검색**
   - [굿즈 이름 검색](https://github.com/yamyamgoods/YamYam-Server/wiki/굿즈-이름-검색)
-  - [스토어 이름 검색](
+  - [스토어 이름 검색](https://github.com/yamyamgoods/YamYam-Server/wiki/스토어-이름-검색)
