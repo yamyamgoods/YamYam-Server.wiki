@@ -1,9 +1,19 @@
 # YamYamGoods API 
 
-### [통신 여부](https://github.com/yamyamgoods/YamYam-Server/wiki/통신-여부)
-### [ERD](https://github.com/yamyamgoods/YamYam-Server/wiki/ERD)
-### [Architecture](https://github.com/yamyamgoods/YamYam-Server/wiki/Architecture)
-### API 카테고리  
+### 통신
+
+- [통신 여부](https://github.com/yamyamgoods/YamYam-Server/wiki/통신-여부)
+
+------
+
+### 서버 환경
+
+- [ERD](https://github.com/yamyamgoods/YamYam-Server/wiki/ERD)
+- [Architecture](https://github.com/yamyamgoods/YamYam-Server/wiki/Architecture)
+
+------
+
+### API  
 
 - **회원**
   - [카카오 로그인](https://github.com/yamyamgoods/YamYam-Server/wiki/카카오-로그인)
